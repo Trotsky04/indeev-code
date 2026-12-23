@@ -1,0 +1,12 @@
+/src-tauri/target/
+/src-tauri/gen/
+*.dmg
+*.app/
+node_modules/
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.indeev.tar.gz

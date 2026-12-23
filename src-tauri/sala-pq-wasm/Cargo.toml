@@ -1,0 +1,19 @@
+[package]
+name = "indeev-sala-pq"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+fips203 = { version = "=0.5.0", default-features = false, features = ["ml-kem-768"] }
+x25519-dalek = { version = "=3.0.0", default-features = false, features = ["static_secrets", "zeroize"] }
+zeroize = "=1.9.2"
+
+[profile.release]
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

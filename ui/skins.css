@@ -1,0 +1,229 @@
+:root {
+  --fuente: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+  --fuente-chat: var(--fuente);
+  --fuente-usuario: var(--mono);
+  --lateral-a: color-mix(in srgb, var(--lateral) 72%, transparent);
+  --fondo-a: color-mix(in srgb, var(--fondo) 96%, transparent);
+  --superficie-a: color-mix(in srgb, var(--superficie) 92%, transparent);
+  --brillo: transparent;
+  --borde-vidrio: var(--linea);
+  --radio-caja: 14px;
+  --papel-html: #fff;
+  --aviso: #e0a83b;
+}
+
+:root, html[data-skin] {
+  --ansi-0: color-mix(in srgb, var(--terminal-texto) 54%, var(--terminal));
+  --ansi-1: color-mix(in srgb, var(--resta) 72%, var(--terminal-texto));
+  --ansi-2: color-mix(in srgb, var(--suma) 72%, var(--terminal-texto));
+  --ansi-3: color-mix(in oklab, oklch(0.82 0.13 85) 80%, var(--terminal-texto));
+  --ansi-4: color-mix(in oklab, oklch(0.72 0.13 255) 80%, var(--terminal-texto));
+  --ansi-5: color-mix(in oklab, oklch(0.74 0.13 330) 80%, var(--terminal-texto));
+  --ansi-6: color-mix(in oklab, oklch(0.80 0.10 205) 80%, var(--terminal-texto));
+  --ansi-7: color-mix(in srgb, var(--terminal-texto) 84%, var(--terminal));
+  --ansi-8: color-mix(in srgb, var(--terminal-texto) 68%, var(--terminal));
+  --ansi-9: color-mix(in oklab, var(--ansi-1) 68%, var(--terminal-texto));
+  --ansi-10: color-mix(in oklab, var(--ansi-2) 68%, var(--terminal-texto));
+  --ansi-11: color-mix(in oklab, var(--ansi-3) 68%, var(--terminal-texto));
+  --ansi-12: color-mix(in oklab, var(--ansi-4) 68%, var(--terminal-texto));
+  --ansi-13: color-mix(in oklab, var(--ansi-5) 68%, var(--terminal-texto));
+  --ansi-14: color-mix(in oklab, var(--ansi-6) 68%, var(--terminal-texto));
+  --ansi-15: var(--terminal-texto);
+}
+
+html[data-skin="papel"], html[data-skin="arena"], html[data-skin="tinta"] { --aviso: #9a6200; }
+@media (prefers-color-scheme: light) { html[data-skin="sistema"] { --aviso: #9a6200; } }
+
+html[data-skin="grafito"] {
+  color-scheme: dark;
+  --fondo: #17171a; --lateral: #111113; --superficie: #202024; --suave: #2a2a2f;
+  --linea: rgba(255,255,255,.075); --texto: #ececf1; --tenue: #9a9aa3; --muy-tenue: #66666e;
+  --acento: #e0896a; --acento-suave: rgba(224,137,106,.15);
+  --bien: #4cc38a; --mal: #ff6b61; --terminal: #0e0e10; --terminal-texto: #e6e6e6;
+  --suma: #56d364; --suma-fondo: rgba(46,160,67,.18); --resta: #ff7b72; --resta-fondo: rgba(248,81,73,.15);
+  --sombra: 0 1px 2px rgba(0,0,0,.35), 0 10px 30px rgba(0,0,0,.35);
+  --brillo: linear-gradient(180deg, rgba(255,255,255,.035), transparent 40%);
+}
+
+html[data-skin="papel"] {
+  color-scheme: light;
+  --fondo: #fbfaf7; --lateral: #f1efea; --superficie: #ffffff; --suave: #ebe9e3;
+  --linea: rgba(0,0,0,.075); --texto: #1d1c1a; --tenue: #6d6a64; --muy-tenue: #a3a09a;
+  --acento: #c8643f; --acento-suave: rgba(200,100,63,.12);
+  --bien: #2f9e63; --mal: #d6453d; --terminal: #1e1e20; --terminal-texto: #e6e6e6;
+  --suma: #1f8a4c; --suma-fondo: rgba(46,160,67,.12); --resta: #c0392b; --resta-fondo: rgba(220,53,69,.10);
+  --sombra: 0 1px 2px rgba(0,0,0,.04), 0 8px 24px rgba(0,0,0,.07);
+}
+
+html[data-skin="medianoche"] {
+  color-scheme: dark;
+  --fondo: #0d1424; --lateral: #0a101d; --superficie: #152038; --suave: #1c2944;
+  --linea: rgba(140,180,255,.10); --texto: #e3ecff; --tenue: #8ea3c7; --muy-tenue: #5a6d90;
+  --acento: #5cc8ff; --acento-suave: rgba(92,200,255,.14);
+  --bien: #3ddc97; --mal: #ff6b81; --terminal: #070c17; --terminal-texto: #d8e6ff;
+  --suma: #3ddc97; --suma-fondo: rgba(61,220,151,.14); --resta: #ff8095; --resta-fondo: rgba(255,107,129,.13);
+  --sombra: 0 1px 2px rgba(0,0,0,.4), 0 12px 34px rgba(0,6,24,.5);
+  --lateral-a: color-mix(in srgb, var(--lateral) 55%, transparent);
+  --fondo-a: color-mix(in srgb, var(--fondo) 96%, transparent);
+  --brillo: radial-gradient(1200px 500px at 70% -10%, rgba(92,200,255,.10), transparent 60%);
+}
+
+html[data-skin="fosforo"] {
+  color-scheme: dark;
+  --fondo: #050806; --lateral: #030503; --superficie: #0b120d; --suave: #122017;
+  --linea: rgba(80,255,140,.10); --texto: #c9f7d6; --tenue: #6fae83; --muy-tenue: #3f6b4d;
+  --acento: #4dff8f; --acento-suave: rgba(77,255,143,.12);
+  --bien: #4dff8f; --mal: #ff5f56; --terminal: #020402; --terminal-texto: #b6f5c8;
+  --suma: #4dff8f; --suma-fondo: rgba(77,255,143,.12); --resta: #ff6f61; --resta-fondo: rgba(255,95,86,.12);
+  --sombra: 0 0 0 1px rgba(77,255,143,.06), 0 10px 30px rgba(0,0,0,.6);
+  --fuente: var(--mono); --fuente-chat: var(--mono);
+  --radio: 6px; --radio-caja: 6px;
+  --brillo: repeating-linear-gradient(0deg, rgba(77,255,143,.018) 0 1px, transparent 1px 3px);
+}
+
+html[data-skin="aurora"] {
+  color-scheme: dark;
+  --fondo: #151020; --lateral: #0f0b18; --superficie: #1f182e; --suave: #2a2140;
+  --linea: rgba(210,170,255,.10); --texto: #f1eaff; --tenue: #a99cc6; --muy-tenue: #6d6290;
+  --acento: #c792ff; --acento-suave: rgba(199,146,255,.15);
+  --bien: #5fe0b0; --mal: #ff6b9a; --terminal: #0b0812; --terminal-texto: #ece2ff;
+  --suma: #5fe0b0; --suma-fondo: rgba(95,224,176,.14); --resta: #ff7aa6; --resta-fondo: rgba(255,107,154,.13);
+  --sombra: 0 1px 2px rgba(0,0,0,.4), 0 12px 34px rgba(20,0,40,.5);
+  --lateral-a: color-mix(in srgb, var(--lateral) 50%, transparent);
+  --fondo-a: color-mix(in srgb, var(--fondo) 96%, transparent);
+  --brillo: radial-gradient(900px 420px at 15% -10%, rgba(199,146,255,.14), transparent 60%), radial-gradient(800px 400px at 95% 0%, rgba(92,200,255,.08), transparent 60%);
+}
+
+html[data-skin="arena"] {
+  color-scheme: light;
+  --fondo: #f7f3ec; --lateral: #ede6da; --superficie: #fffdf9; --suave: #e9e1d3;
+  --linea: rgba(80,50,20,.09); --texto: #2a2118; --tenue: #7a6a58; --muy-tenue: #ad9d8a;
+  --acento: #b5562f; --acento-suave: rgba(181,86,47,.12);
+  --bien: #3a8f5c; --mal: #c8423a; --terminal: #261d15; --terminal-texto: #f3e8da;
+  --suma: #2f7d4c; --suma-fondo: rgba(47,125,76,.12); --resta: #b23a30; --resta-fondo: rgba(178,58,48,.10);
+  --sombra: 0 1px 2px rgba(60,30,0,.05), 0 8px 24px rgba(60,30,0,.08);
+  --lateral-a: color-mix(in srgb, var(--lateral) 62%, transparent);
+  --fondo-a: color-mix(in srgb, var(--fondo) 96%, transparent);
+}
+
+html[data-skin="salvia"] {
+  color-scheme: dark;
+  --fondo: #181e1b; --lateral: #131815; --superficie: #212824; --suave: #2a332e;
+  --linea: rgba(210,230,216,.075); --texto: #dce4de; --tenue: #94a298; --muy-tenue: #616f66;
+  --acento: #7fb69e; --acento-suave: rgba(127,182,158,.15);
+  --bien: #6ec494; --mal: #df7a72; --terminal: #101512; --terminal-texto: #d5e0d8;
+  --suma: #73c991; --suma-fondo: rgba(115,201,145,.15); --resta: #e07d75; --resta-fondo: rgba(224,125,117,.14);
+  --sombra: 0 1px 2px rgba(0,0,0,.32), 0 10px 28px rgba(4,12,8,.38);
+}
+
+html[data-skin="bruma"] {
+  color-scheme: dark;
+  --fondo: #21252b; --lateral: #1b1e23; --superficie: #282c34; --suave: #313640;
+  --linea: rgba(255,255,255,.065); --texto: #cbd1dc; --tenue: #8d95a3; --muy-tenue: #606775;
+  --acento: #88a6be; --acento-suave: rgba(136,166,190,.14);
+  --bien: #84b596; --mal: #cc8282; --terminal: #171a1f; --terminal-texto: #c5ccd8;
+  --suma: #88b896; --suma-fondo: rgba(136,184,150,.14); --resta: #c98686; --resta-fondo: rgba(201,134,134,.13);
+  --sombra: 0 1px 2px rgba(0,0,0,.26), 0 8px 24px rgba(0,0,0,.28);
+}
+
+html[data-skin="tinta"] {
+  color-scheme: light;
+  --fondo: #eeebe2; --lateral: #e4e0d5; --superficie: #f5f3ec; --suave: #dfdbd0;
+  --linea: rgba(40,38,32,.085); --texto: #2c2b28; --tenue: #68655e; --muy-tenue: #98948b;
+  --acento: #4c6472; --acento-suave: rgba(76,100,114,.12);
+  --bien: #3c7d59; --mal: #b34a42; --terminal: #23221f; --terminal-texto: #e8e5dc;
+  --suma: #2e734c; --suma-fondo: rgba(46,115,76,.11); --resta: #a6423a; --resta-fondo: rgba(166,66,58,.10);
+  --sombra: 0 1px 2px rgba(30,28,20,.04), 0 6px 18px rgba(30,28,20,.06);
+}
+
+html[data-skin="prettycode"] {
+  color-scheme: dark;
+  --fondo: #1a1b26; --lateral: #15161e; --superficie: #222436; --suave: #2b2e42;
+  --linea: rgba(169,177,214,.09); --texto: #c8d3f5; --tenue: #828bb8; --muy-tenue: #565f89;
+  --acento: #7aa2f7; --acento-suave: rgba(122,162,247,.15);
+  --bien: #9ece6a; --mal: #f7768e; --terminal: #11121a; --terminal-texto: #c8d3f5;
+  --suma: #9ece6a; --suma-fondo: rgba(158,206,106,.15); --resta: #f7768e; --resta-fondo: rgba(247,118,142,.14);
+  --sombra: 0 1px 2px rgba(0,0,0,.42), 0 12px 32px rgba(8,9,16,.48);
+  --brillo: linear-gradient(180deg, rgba(122,162,247,.035), transparent 36%);
+}
+
+html[data-skin="ambar"] {
+  color-scheme: dark;
+  --fondo: #181512; --lateral: #12100e; --superficie: #221e1a; --suave: #2d2722;
+  --linea: rgba(235,219,178,.085); --texto: #ebdbb2; --tenue: #a89984; --muy-tenue: #6e6357;
+  --acento: #e7a63a; --acento-suave: rgba(231,166,58,.15);
+  --bien: #b8bb26; --mal: #fb4934; --terminal: #0f0d0b; --terminal-texto: #ebdbb2;
+  --suma: #b8bb26; --suma-fondo: rgba(184,187,38,.14); --resta: #fb4934; --resta-fondo: rgba(251,73,52,.14);
+  --sombra: 0 1px 2px rgba(0,0,0,.48), 0 10px 28px rgba(0,0,0,.52);
+  --fuente: var(--mono); --fuente-chat: var(--mono);
+  --radio: 8px; --radio-caja: 8px;
+}
+
+html[data-skin="sistema"] { color-scheme: light dark; }
+
+:root {
+  --texto-secundario: color-mix(in srgb, var(--tenue) 75%, var(--texto));
+  --texto-aviso: color-mix(in srgb, var(--aviso) 68%, var(--texto));
+  --texto-worktree: #d1c3ff;
+  --texto-acento: color-mix(in srgb, var(--acento) 75%, var(--texto));
+}
+
+html:is([data-skin="papel"], [data-skin="arena"], [data-skin="tinta"]) {
+  --texto-worktree: #5a229f;
+  --texto-acento: color-mix(in srgb, var(--acento) 54%, var(--texto));
+}
+@media (prefers-color-scheme: light) {
+  html[data-skin="sistema"] {
+    --texto-worktree: #5a229f;
+    --texto-acento: color-mix(in srgb, var(--acento) 54%, var(--texto));
+  }
+}
+
+:root[data-skin] :is(.pastilla.p-modo[data-modo="bypassPermissions"], .perm-razon, .aj-doc-chip.faltante) {
+  color: var(--texto-aviso);
+}
+
+html:root[data-skin] :is(.chip.wt-badge, .h-chip.wt-chip) {
+  color: var(--texto-worktree);
+}
+
+:root[data-skin] :is(.tira .t-proy, .h-proyecto, .mini-proy, .sk-proy, .sk-sec h2:has(.pdot)) {
+  color: var(--texto);
+}
+:root[data-skin] .tira.activa .t-proy {
+  background-color: color-mix(in srgb, var(--p) 6%, transparent);
+}
+
+:root[data-skin] :is(
+  .seccion, .item .n, .fila .n, .d-barra .n, .buscador kbd, .vacio-lateral, .vacio-col,
+  .vacio.inicio-sereno, .h-ruta, .aj-nav-txt small, .ps-sec > label, .sk-sec h2 span:last-child
+) {
+  --muy-tenue: var(--texto-secundario);
+}
+:root[data-skin] .aj-nav-btn.on .aj-nav-txt small {
+  color: var(--texto-secundario);
+}
+
+:root[data-skin] :is(.aj-doctor-panel .ps-link-btn, .auth-lock-kicker, .aj-nav-btn.on .aj-nav-txt,
+  .aj-chip-btn.on, .aj-panel .chip.acento) {
+  color: var(--texto-acento);
+}
+:root[data-skin] .aj-doctor-panel .ps-link-btn:hover {
+  color: color-mix(in srgb, var(--texto-acento) 70%, var(--texto));
+}
+
+.aj-doctor-panel :is(.aj-doc-chip.ok, .aj-doc-chip.ok svg),
+.aj-doctor-panel ~ .aj-panel .aj-pm-tit .chip.bien {
+  color: color-mix(in srgb, var(--bien) 58%, var(--texto));
+}
+.aj-doctor-panel ~ .aj-panel .aj-pm-tit .chip.mal {
+  color: color-mix(in srgb, var(--mal) 62%, var(--texto));
+}
+
+#vista-hilos.dividida .hilo-pane:not(.enfocado) {
+  --texto-aviso: var(--texto);
+  --texto-secundario: color-mix(in srgb, var(--tenue) 48%, var(--texto));
+}
+#vista-hilos.dividida .hilo-pane:not(.enfocado) :is(.chip.wt-badge, .h-chip.wt-chip) {
+  color: color-mix(in srgb, var(--texto-worktree) 70%, var(--texto));
+}

@@ -1,0 +1,20 @@
+{
+  "identifier": "default",
+  "description": "Ventana principal",
+  "windows": [
+    "main"
+  ],
+  "permissions": [
+    "core:default",
+    "core:window:allow-start-dragging",
+    "core:window:allow-set-effects",
+    "core:window:allow-set-badge-count",
+    "core:window:allow-set-focus",
+    "core:window:allow-unminimize",
+    "core:window:allow-show",
+    "core:window:allow-request-user-attention",
+    "core:window:allow-set-theme",
+    "core:webview:allow-set-webview-zoom",
+    "notification:default"
+  ]
+}

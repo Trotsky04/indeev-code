@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img"><title>indeev-code · Hilos</title>
+      <rect x="14" y="5" width="31" height="26" rx="5.5" fill="#5a7094" stroke="#142239" stroke-width="1.6"/>
+      <rect x="9.5" y="10" width="31" height="26" rx="5.5" fill="#7f95b8" stroke="#142239" stroke-width="1.6"/>
+      <rect x="5" y="15" width="31" height="26" rx="5.5" fill="#dfe7f3" stroke="#142239" stroke-width="1.6"/>
+      <g fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M11 23L16.2 28L11 33" stroke="#047857"/>
+        <path class="ic-nucleo" d="M20.5 33H29" stroke="#0a8aa3"/>
+      </g></svg>

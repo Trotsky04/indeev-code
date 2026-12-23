@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+
+  <key>CFBundleIconName</key>
+  <string>AppIcon</string>
+  <key>CFBundleURLTypes</key>
+  <array>
+    <dict>
+      <key>CFBundleURLName</key>
+      <string>local.gestor-de-chats.v2.deeplink</string>
+      <key>CFBundleTypeRole</key>
+      <string>Editor</string>
+      <key>CFBundleURLSchemes</key>
+      <array>
+        <string>indeev</string>
+      </array>
+    </dict>
+  </array>
+  <key>NSDocumentsFolderUsageDescription</key>
+  <string>indeev-code necesita acceso a Documentos para descubrir tus repositorios Git, editar código con tus agentes y abrir vistas previas locales.</string>
+  <key>NSDesktopFolderUsageDescription</key>
+  <string>indeev-code necesita acceso al Escritorio para abrir proyectos y archivos que adjuntes a tus conversaciones.</string>
+  <key>NSDownloadsFolderUsageDescription</key>
+  <string>indeev-code necesita acceso a Descargas para importar respaldos (.indeev.tar.gz), adjuntos y proyectos descargados.</string>
+  <key>NSMicrophoneUsageDescription</key>
+  <string>indeev-code usa el micrófono para dictar y grabar reuniones cuando eliges iniciar la captura.</string>
+  <key>NSAppleEventsUsageDescription</key>
+  <string>indeev-code necesita controlar Terminal, iTerm2 y Finder para abrir sesiones CLI autenticadas, selectores nativos y revelar archivos.</string>
+  <key>NSLocalNetworkUsageDescription</key>
+  <string>indeev-code utiliza puertos locales seguros (127.0.0.1) para su puente MCP entre agentes, flujos y salas compartidas cifradas.</string>
+  <key>NSSystemAdministrationUsageDescription</key>
+  <string>indeev-code solicita permiso de gestión de aplicaciones para actualizar su paquete en /Applications sin interrupciones.</string>
+</dict>
+</plist>

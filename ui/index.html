@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="es" data-skin="prettycode">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>indeev-code</title>
+<link rel="stylesheet" href="estilos.css">
+<link rel="stylesheet" href="skins.css">
+<link rel="stylesheet" href="v3.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute;pointer-events:none" aria-hidden="true">
+  <defs>
+    <linearGradient id="ag-grad" x1="16" y1="22" x2="92" y2="94" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFE432"/>
+      <stop offset="32%" stop-color="#FC413D"/>
+      <stop offset="68%" stop-color="#3186FF"/>
+      <stop offset="100%" stop-color="#00C462"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<aside id="lateral">
+  <div class="arrastre" data-tauri-drag-region><button class="icono b-lateral" data-lateral="1" aria-label="Ocultar la barra lateral" title="Ocultar la barra lateral (⌘B)"></button></div>
+  <div class="marca" data-tauri-drag-region title="indeev-code"><svg class="marca-simbolo" aria-hidden="true" viewBox="0 0 48 48">
+      <rect class="losa l1" x="14" y="5" width="31" height="26" rx="5.5" fill="#5a7094" stroke="#142239" stroke-width="1.6"/>
+      <rect class="losa l2" x="9.5" y="10" width="31" height="26" rx="5.5" fill="#7f95b8" stroke="#142239" stroke-width="1.6"/>
+      <rect class="losa l3" x="5" y="15" width="31" height="26" rx="5.5" fill="#dfe7f3" stroke="#142239" stroke-width="1.6"/>
+      <g fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+        <path class="prompt" d="M11 23L16.2 28L11 33" stroke="#047857" pathLength="1"/>
+        <path class="cursor" d="M20.5 33H29" stroke="#0a8aa3"/>
+      </g></svg><svg class="marca-nombre" aria-label="indeev-code" viewBox="0 0 455 77"><g transform="translate(8 8) scale(0.08)"><g fill="currentColor"><path d="M61 754L61 274L171 274L171 754Z"/><path d="M594 754L594 477Q594 429 563.5 398Q533 367 485 367Q453 367 428 381Q403 395 389 420Q375 445 375 477L375 754L265 754L265 274L375 274L375 328Q395 304 423 288Q465 264 518 264Q572 264 614 291.5Q656 319 680 362.5Q704 406 704 453L704 754Z"/><path d="M987 764Q922 764 869.5 731Q817 698 786.5 641.5Q756 585 756 515Q756 444 786.5 387.5Q817 331 869.5 297.5Q922 264 987 264Q1042 264 1085 287Q1113 303 1134 327L1134 34L1244 34L1244 754L1134 754L1134 702Q1114 725 1085 740Q1042 764 987 764ZM1005 660Q1046 660 1076.5 641.5Q1107 623 1124 590Q1141 557 1141 514Q1141 471 1124 438Q1107 405 1076.5 386.5Q1046 368 1006 368Q965 368 934.5 386.5Q904 405 886.5 438Q869 471 869 514Q869 557 886.5 590Q904 623 934.5 641.5Q965 660 1005 660Z"/><path d="M1559 764Q1487 764 1429.5 731.5Q1372 699 1338.5 642Q1305 585 1305 514Q1305 443 1338 386.5Q1371 330 1427.5 297Q1484 264 1553 264Q1620 264 1671.5 295Q1723 326 1752.5 380Q1782 434 1782 503Q1782 515 1780.5 527.5Q1779 540 1776 555L1418 555Q1422 574 1431 590Q1449 624 1482 642.5Q1515 661 1558 661Q1595 661 1626.5 648Q1658 635 1680 610L1750 681Q1715 722 1665 743Q1615 764 1559 764ZM1418 465L1674 465Q1669 444 1661 427Q1646 397 1618.5 381Q1591 365 1551 365Q1509 365 1478 383Q1447 401 1430 433Q1422 448 1418 465Z"/><path d="M2063 764Q1991 764 1933.5 731.5Q1876 699 1842.5 642Q1809 585 1809 514Q1809 443 1842 386.5Q1875 330 1931.5 297Q1988 264 2057 264Q2124 264 2175.5 295Q2227 326 2256.5 380Q2286 434 2286 503Q2286 515 2284.5 527.5Q2283 540 2280 555L1922 555Q1926 574 1935 590Q1953 624 1986 642.5Q2019 661 2062 661Q2099 661 2130.5 648Q2162 635 2184 610L2254 681Q2219 722 2169 743Q2119 764 2063 764ZM1922 465L2178 465Q2173 444 2165 427Q2150 397 2122.5 381Q2095 365 2055 365Q2013 365 1982 383Q1951 401 1934 433Q1926 448 1922 465Z"/><path d="M2498 754L2279 274L2401 274L2532 581L2664 274L2781 274L2562 754Z"/></g><path d="M107.101,16.027 Q117,6.128 126.899,16.027 L220.973,110.101 Q230.872,120 220.973,129.899 L126.899,223.973 Q117,233.872 107.101,223.973 L13.027,129.899 Q3.128,120 13.027,110.101Z" class="marca-rombo"/></g><text class="marca-code" x="229" y="68.3" font-size="80">-code</text></svg></div>
+  <div class="buscador">
+    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="7" cy="7" r="4.6"/><path d="m10.5 10.5 3 3" stroke-linecap="round"/></svg>
+    <input id="buscar" aria-label="Buscar chats y proyectos" placeholder="Buscar chats y proyectos" spellcheck="false">
+    <kbd>⌘K</kbd>
+  </div>
+  <div class="split-nuevo" id="grupo-nuevo">
+    <button class="boton-nuevo split-main" id="nuevo" aria-label="Nuevo chat con el proveedor predeterminado" title="Nuevo chat con el proveedor predeterminado (⌘N)">
+      <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M8 3.5v9M3.5 8h9"/></svg>
+      <span class="bn-txt">Nuevo chat</span>
+      <span class="bn-prov" id="nuevo-prov-badge"></span>
+      <kbd>⌘N</kbd>
+    </button>
+    <button class="boton-nuevo split-drop" id="nuevo-elegir" type="button" aria-label="Elegir proveedor o modelo para nuevo chat" title="Iniciar chat nuevo eligiendo proveedor y modelo">
+      <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m3 4.5 3 3 3-3"/></svg>
+    </button>
+  </div>
+  <nav class="desplazable" id="navegacion"></nav>
+  <nav id="lateral-reuniones" class="desplazable" aria-label="Reuniones" hidden>
+    <div class="reunion-lateral-cab"><h2>Reuniones</h2><button type="button" class="icono" id="reuniones-audio" aria-label="Transcribir un audio" title="Transcribir un audio"><span data-r-icono="audio"></span></button><button type="button" class="boton primario" id="reuniones-nueva" aria-label="Nueva reunión" title="Nueva reunión"><span data-r-icono="mas"></span>Nueva</button></div>
+    <label class="reunion-busqueda"><span data-r-icono="buscar"></span><input type="search" id="reuniones-buscar" aria-label="Buscar reuniones" placeholder="Buscar reuniones" spellcheck="false"></label>
+    <div id="reuniones-lista"></div>
+    <p id="reuniones-vacia" role="status"></p>
+    <button type="button" class="boton" id="reuniones-mas" hidden>Más reuniones</button>
+  </nav>
+  <div class="pie-lateral" id="pie-lateral">
+    <div class="cuota" id="cuota" title="Uso de tu plan"></div>
+    <div class="pie-botones">
+      <button class="icono" data-ir="explorador" aria-label="Explorar carpetas" title="Explorar carpetas (⌘E)"></button>
+      <button class="icono" data-ir="skills" aria-label="Skills" title="Skills"></button>
+      <button class="icono" data-ir="flujos" aria-label="Flujos" title="Flujos"></button>
+      <button class="icono" data-ir="reuniones" aria-label="Reuniones" title="Reuniones"></button>
+      <button class="icono" data-ir="ajustes" aria-label="Ajustes" title="Ajustes (⌘,)"></button>
+    </div>
+  </div>
+</aside>
+
+<main id="principal">
+  <header id="pestanas" data-tauri-drag-region>
+    <button class="icono b-lateral mostrar" data-lateral="1" aria-label="Mostrar la barra lateral" title="Mostrar la barra lateral (⌘B)"></button>
+    <div class="tiras" id="tiras" data-tauri-drag-region></div>
+    <div class="tira-nueva-split">
+      <button class="tira nueva" data-tira="nuevo" type="button" aria-label="Nuevo chat" title="Nuevo chat con proveedor predeterminado (⌘N)"></button>
+      <button class="tira nueva-drop" data-tira="nuevo-menu" type="button" aria-label="Elegir proveedor o modelo" title="Nuevo chat eligiendo proveedor o modelo"></button>
+    </div>
+    <div class="acciones-pestanas">
+      <div class="tam-division oculto" id="tam-division" title="Tamaño del texto en la vista dividida (⌥⌘+ / ⌥⌘-)"><button data-tam="-0.06" aria-label="Reducir texto de la vista dividida">A-</button><button data-tam="0" aria-label="Restablecer escala"><svg class="ic-v" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13.2 8a5.2 5.2 0 1 1-1.4-3.6"/><path d="M13.2 2.5v2.6h-2.6"/></svg></button><button data-tam="0.06" aria-label="Aumentar texto de la vista dividida">A+</button></div>
+      <button class="icono" id="b-terminal" type="button" aria-label="Terminal integrada" aria-pressed="false" title="Terminal (⌘J)"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1.75" y="2.75" width="12.5" height="10.5" rx="2"/><path d="m4.5 6.5 2 1.5-2 1.5M8 10h3.5"/></svg></button>
+      <div class="dividir-split">
+        <button class="icono" id="dividir" aria-label="Vista dividida" title="Agregar un chat al lado (⌘\)"></button>
+        <button class="icono dividir-drop" id="dividir-menu" type="button" aria-label="Presets de pantalla dividida" title="Elegir distribución y chats en pantalla dividida"></button>
+      </div>
+    </div>
+  </header>
+  <div id="barra-ramas-global" class="barra-ramas barra-ramas-tab oculto" aria-label="Subagentes y salas de la pestaña activa"></div>
+
+  <section id="vista-explorador" class="vista"></section>
+  <section id="vista-hilos" class="vista oculto"></section>
+  <section id="vista-ajustes" class="vista desplazable oculto"></section>
+  <section id="vista-skills" class="vista desplazable oculto"></section>
+  <section id="vista-flujos" class="vista oculto"></section>
+  <section id="vista-reuniones" class="vista desplazable oculto" aria-labelledby="reuniones-titulo">
+    <div class="reunion-incidencia"><span data-r-icono="alerta"></span><p id="reunion-error" role="status"></p><button type="button" class="boton" id="reunion-volver-captura" hidden></button></div>
+    <section id="reunion-sin-seleccion" class="reunion-portada">
+      <div class="reunion-bienvenida">
+        <div class="reunion-portada-copia">
+          <span class="reunion-antetitulo"><span data-r-icono="microfono"></span>Todo ocurre en este equipo</span>
+          <h1 id="reuniones-titulo">Reuniones</h1>
+          <p>Graba la conversación y obtén la transcripción en local. Después conviértela en una minuta con decisiones y tareas, o llévala a un chat.</p>
+          <div class="reunion-portada-acciones">
+            <button type="button" class="boton primario" id="reunion-portada-nueva"><span data-r-icono="microfono"></span>Nueva reunión</button>
+            <button type="button" class="boton" id="reunion-portada-audio"><span data-r-icono="audio"></span>Transcribir un audio</button>
+          </div>
+          <div id="reunion-disponibilidad" class="reunion-motores" role="status"></div>
+        </div>
+        <div class="reunion-escena" aria-hidden="true">
+          <div class="reunion-losa reunion-losa-audio"><span class="reunion-losa-rotulo"><span data-r-icono="audio"></span>Audio</span><div class="reunion-losa-onda" id="reunion-losa-onda"></div></div>
+          <div class="reunion-losa reunion-losa-texto"><span class="reunion-losa-rotulo"><span data-r-icono="reuniones"></span>Transcripción</span><i></i><i></i><i></i></div>
+          <div class="reunion-losa reunion-losa-minuta"><span class="reunion-losa-rotulo"><span data-r-icono="check"></span>Minuta</span><b></b><b></b><b></b></div>
+        </div>
+      </div>
+      <div id="reunion-recientes"></div>
+    </section>
+    <dialog class="reunion-hoja" id="reunion-hoja" aria-labelledby="reunion-hoja-titulo">
+      <form id="reunion-form">
+        <fieldset>
+          <header class="reunion-hoja-cab">
+            <span class="reunion-hoja-glifo" id="reunion-hoja-glifo" data-r-icono="microfono"></span>
+            <div><h2 id="reunion-hoja-titulo">Nueva reunión</h2><p id="reunion-hoja-detalle">Se graba y se transcribe en este equipo.</p></div>
+            <button type="button" class="icono" id="reunion-hoja-cerrar" aria-label="Cerrar" title="Cerrar (Esc)"><span data-r-icono="cerrar"></span></button>
+          </header>
+          <div class="reunion-importe" id="reunion-importe" role="status" aria-live="polite" hidden>
+            <div class="reunion-importe-onda" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <strong id="reunion-importe-titulo">Transcribiendo en este equipo</strong>
+            <span id="reunion-importe-detalle"></span>
+            <progress id="reunion-importe-barra" max="1" value="0" aria-label="Progreso de la transcripción"></progress>
+            <button type="button" class="boton" id="reunion-importe-cancelar">Cancelar</button>
+          </div>
+          <div class="reunion-hoja-cuerpo desplazable">
+            <div class="reunion-campo" id="reunion-campo-archivo" hidden><span class="reunion-rotulo">Archivo</span>
+              <div class="reunion-caja reunion-archivo"><span data-r-icono="audio"></span><span id="reunion-archivo-nombre"></span><button type="button" class="boton" id="reunion-archivo-cambiar">Cambiar</button></div>
+            </div>
+            <div class="reunion-campo"><label class="reunion-rotulo" for="reunion-titulo">Título</label>
+              <div class="reunion-caja"><input id="reunion-titulo" aria-label="Título de la reunión" maxlength="256" autocomplete="off"></div>
+            </div>
+            <div class="reunion-campo"><label class="reunion-rotulo" for="reunion-persona">Participantes<small id="reunion-cuenta-personas"></small></label>
+              <div class="reunion-chips reunion-caja"><div id="reunion-participantes"></div><input id="reunion-persona" autocomplete="off" maxlength="128" placeholder="Escribe un nombre y pulsa Intro" aria-controls="reunion-personas"></div>
+              <div id="reunion-personas" role="group" aria-label="Personas frecuentes" hidden></div>
+            </div>
+            <div class="reunion-campo"><span class="reunion-rotulo">Destino</span>
+              <div class="reunion-opciones" role="group" aria-label="Destino">
+                <button type="button" class="reunion-opcion" id="reunion-notas"><span class="reunion-opcion-glifo" data-r-icono="reuniones"></span><span class="reunion-opcion-texto"><strong>Mis notas</strong><small>Privada, fuera de los proyectos</small></span></button>
+                <button type="button" class="reunion-opcion" id="reunion-carpeta"><span class="reunion-opcion-glifo" data-r-icono="carpeta"></span><span class="reunion-opcion-texto"><strong>Proyecto</strong><small id="reunion-destino-proyecto">Vincúlala a una carpeta</small></span></button>
+              </div>
+              <div id="reunion-elige-proyecto" class="reunion-elige-proyecto" hidden></div>
+              <output id="reunion-destino" class="reunion-nota-campo"></output>
+            </div>
+            <div class="reunion-campo" id="reunion-campo-motor"><span class="reunion-rotulo">Transcripción</span>
+              <div id="reunion-motor-elegido" class="reunion-opciones reunion-opciones-motor" role="radiogroup" aria-label="Motor de transcripción"></div>
+            </div>
+          </div>
+          <p id="reunion-hoja-error" role="status"></p>
+          <footer class="reunion-acciones reunion-hoja-acciones">
+            <button type="submit" class="boton primario" value="grabar" id="reunion-enviar-grabar"><span data-r-icono="microfono"></span>Empezar a grabar</button>
+            <button type="submit" class="boton primario" value="audio" id="reunion-enviar-audio" hidden><span data-r-icono="audio"></span>Transcribir y guardar</button>
+            <button type="submit" class="boton" value="borrador" id="reunion-enviar-borrador">Guardar como borrador</button>
+            <button type="button" class="boton reunion-boton-texto" id="reunion-atras">Cancelar</button>
+          </footer>
+        </fieldset>
+      </form>
+    </dialog>
+    <article id="reunion-detalle" aria-label="Detalle de la reunión" tabindex="0" hidden>
+      <aside class="reunion-interrupcion" id="reunion-interrupcion" hidden>
+        <span data-r-icono="alerta"></span><div><strong>Grabación interrumpida</strong><p id="reunion-motivo-fin"></p></div>
+        <button type="button" class="boton" id="reunion-continuar-aviso">Continuar</button>
+      </aside>
+      <aside class="reunion-permiso" id="reunion-permiso" hidden>
+        <header><span data-r-icono="microfono"></span><div><strong>Permite el micrófono</strong><p>Autoriza el acceso en macOS para empezar a grabar.</p></div></header>
+        <ol><li>Abre Ajustes del sistema.</li><li>En Privacidad y seguridad, entra en Micrófono y activa indeev.</li><li>Vuelve a la reunión y pulsa Grabar.</li></ol>
+        <button type="button" class="boton" id="reunion-ajustes-micro">Abrir Ajustes del sistema</button>
+      </aside>
+      <header class="reunion-ficha"><div class="reunion-ficha-texto">
+        <div id="reunion-metadatos"><span id="reunion-ubicacion"></span><time id="reunion-fecha"></time><span id="reunion-duracion-detalle" hidden></span></div>
+        <div class="reunion-titulo-en-linea"><input id="reunion-h2" aria-label="Título de la reunión" title="Editar título" maxlength="256"><button type="button" class="icono" id="reunion-editar-titulo" aria-label="Editar título" title="Editar título"><span data-r-icono="lapiz"></span></button><button type="button" class="icono" id="reunion-mas" aria-label="Más acciones" title="Más acciones" aria-haspopup="true"><span data-r-icono="puntos"></span></button></div>
+        <div id="reunion-nombres" class="reunion-chips"></div>
+      </div><div class="reunion-reloj"><span id="reunion-estado" role="status"></span><span id="reunion-tiempo" aria-label="Duración"></span></div>
+      <div class="reunion-acciones reunion-cab-acciones" hidden>
+        <button type="button" class="boton" id="reunion-generar">Generar minuta</button>
+        <button type="button" class="boton" id="reunion-cancelar-minuta" hidden>Cancelar generación</button>
+        <span id="reunion-iniciar-accion"><button type="button" class="boton primario" id="reunion-iniciar-chat"><span data-r-icono="chat"></span>Iniciar chat</button></span>
+      </div></header>
+      <div class="reunion-escenario" id="reunion-escenario"><canvas id="reunion-visualizador" aria-hidden="true"></canvas><span id="reunion-pista"></span></div>
+      <nav id="reunion-pestanas" class="reunion-pestanas" aria-label="Detalle de reunión">
+        <button type="button" data-reunion-tab="minuta"><span data-r-icono="check"></span>Minuta</button><button type="button" data-reunion-tab="transcripcion"><span data-r-icono="reuniones"></span>Transcripción</button><button type="button" data-reunion-tab="audio"><span data-r-icono="audio"></span>Audio</button>
+      </nav>
+      <section id="reunion-panel-minuta" hidden>
+        <div id="reunion-minuta" aria-live="polite"></div>
+      </section>
+      <section id="reunion-panel-audio" hidden>
+        <div class="reunion-reproductor">
+          <button type="button" class="reunion-play" id="reunion-reproducir" aria-label="Reproducir audio" title="Reproducir audio" hidden></button>
+          <div class="reunion-onda"><canvas id="reunion-picos" aria-hidden="true"></canvas>
+            <input id="reunion-posicion" type="range" min="0" max="0" step="100" value="0" aria-label="Posición del audio"></div>
+          <output id="reunion-posicion-tiempo"></output>
+        </div>
+        <div class="reunion-acciones reunion-reproductor-pie">
+          <p id="reunion-audio" role="status"></p>
+          <div class="reunion-velocidad"><span>Velocidad</span>
+            <div class="reunion-segmentado" id="reunion-velocidad" role="group" aria-label="Velocidad"><button type="button" data-velocidad="1" aria-pressed="true">1×</button><button type="button" data-velocidad="1.5" aria-pressed="false">1,5×</button><button type="button" data-velocidad="2" aria-pressed="false">2×</button></div>
+          </div>
+        </div>
+        <audio id="reunion-audio-player" preload="none" hidden aria-label="Audio de la reunión"></audio>
+      </section>
+      <section id="reunion-panel-transcripcion">
+        <div id="reunion-transcripcion" class="desplazable" tabindex="0" aria-label="Tramos de la transcripción"></div>
+        <div class="reunion-acciones" id="reunion-paginacion" aria-label="Páginas de transcripción">
+          <button type="button" class="boton" id="reunion-anterior">Página anterior</button>
+          <button type="button" class="boton" id="reunion-siguiente">Página siguiente</button>
+        </div>
+        <button type="button" class="boton" id="reunion-al-final" hidden><span data-r-icono="flecha"></span>Ir al final</button>
+      </section>
+      <div class="reunion-controles reunion-acciones">
+        <button type="button" class="boton reunion-dock-motor" id="reunion-motores-control" aria-haspopup="true">Motor</button>
+        <button type="button" class="boton primario" id="reunion-reanudar" title="Continuar (Espacio)"></button>
+        <button type="button" class="boton" id="reunion-pausar" aria-label="Pausar" title="Pausar (Espacio)"></button>
+        <button type="button" class="boton reunion-dock-guardar" id="reunion-guardar" title="Guardar reunión (⌘S)"><span data-r-icono="check"></span>Guardar reunión</button>
+      </div>
+    </article>
+    <dialog class="reunion-hoja" id="reunion-dialogo" aria-labelledby="reunion-dialogo-titulo">
+      <form id="reunion-dialogo-form">
+        <header class="reunion-hoja-cab">
+          <span class="reunion-hoja-glifo" id="reunion-dialogo-glifo"></span>
+          <div><h2 id="reunion-dialogo-titulo"></h2><p id="reunion-dialogo-datos"></p></div>
+          <button type="button" class="icono" id="reunion-dialogo-x" aria-label="Cerrar" title="Cerrar (Esc)"><span data-r-icono="cerrar"></span></button>
+        </header>
+        <div class="reunion-hoja-cuerpo desplazable">
+          <div class="reunion-campo" id="reunion-chat-campo-proyecto"><span class="reunion-rotulo">Proyecto</span>
+            <button type="button" class="reunion-caja reunion-elegir-proyecto" id="reunion-chat-proyecto">Elegir proyecto…</button>
+            <div id="reunion-chat-elige-proyecto" class="reunion-elige-proyecto" hidden></div>
+          </div>
+          <div class="reunion-campo" id="reunion-chat-campo-adjuntos"><span class="reunion-rotulo">Se adjuntan al chat</span><div id="reunion-chat-adjuntos"></div></div>
+          <ul class="reunion-comparte" id="reunion-comparte">
+            <li data-comparte="si"><span data-r-icono="check"></span><strong>Transcripción</strong><small>Se envía al proveedor</small></li>
+            <li data-comparte="si"><span data-r-icono="check"></span><strong>Nombres de participantes</strong><small>Se envían al proveedor</small></li>
+            <li data-comparte="no"><span data-r-icono="candado"></span><strong>Audio</strong><small>Permanece en tu equipo</small></li>
+          </ul>
+          <div class="reunion-campo"><span class="reunion-rotulo">Proveedor</span>
+            <div id="reunion-lista-proveedor" class="reunion-opciones reunion-opciones-proveedor" role="radiogroup" aria-label="Proveedor"></div>
+            <select id="reunion-proveedor" hidden aria-label="Proveedor"></select>
+          </div>
+          <div class="reunion-campo"><span class="reunion-rotulo">Modelo</span>
+            <div id="reunion-lista-modelo" class="reunion-modelos desplazable" role="radiogroup" aria-label="Modelo"></div>
+            <select id="reunion-modelo" hidden aria-label="Modelo"></select>
+          </div>
+        </div>
+        <p id="reunion-dialogo-error" role="status"></p>
+        <footer class="reunion-acciones reunion-hoja-acciones"><button type="submit" class="boton primario" id="reunion-dialogo-confirmar"></button><button type="button" class="boton reunion-boton-texto" id="reunion-dialogo-cerrar">Cancelar</button></footer>
+      </form>
+    </dialog>
+    <dialog class="reunion-hoja reunion-confirmacion" id="reunion-confirmacion" aria-labelledby="reunion-confirmacion-titulo" aria-describedby="reunion-confirmacion-texto">
+      <form method="dialog">
+        <span class="reunion-hoja-glifo" id="reunion-confirmacion-glifo"></span>
+        <h2 id="reunion-confirmacion-titulo"></h2>
+        <p id="reunion-confirmacion-texto"></p>
+        <div class="reunion-acciones"><button type="submit" class="boton" value="no" id="reunion-confirmacion-no">Cancelar</button><button type="submit" class="boton primario" value="si" id="reunion-confirmacion-si"></button></div>
+      </form>
+    </dialog>
+  </section>
+</main>
+
+<aside id="panel" class="oculto" aria-label="Barra lateral de documentos">
+  <header class="p-cab" data-tauri-drag-region>
+    <div class="p-titulos"><div class="p-nombre" id="p-nombre"></div><div class="ruta" id="p-ruta"></div></div>
+    <div class="p-acciones" id="p-acciones"></div>
+  </header>
+  <div class="p-cuerpo desplazable" id="p-cuerpo"></div>
+</aside>
+
+<template id="plantilla-hilo">
+  <div class="hilo-pane">
+    <header class="h-cab">
+      <span class="h-proyecto"></span>
+      <div class="h-titulos"><div class="h-titulo"></div><div class="ruta h-ruta"></div></div>
+      <div class="h-acciones"></div>
+    </header>
+    <div class="barra-ramas oculto" aria-label="Ramas y subagentes de este hilo"></div>
+    <div class="h-cuerpo">
+      <div class="desplazable mensajes"></div>
+      <aside class="h-lateral oculto"></aside>
+    </div>
+    <div class="redactor">
+      <button class="ir-abajo oculto" aria-label="Ir al final de la conversación" title="Ir al final"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v9.5M3.8 8.4 8 12.6l4.2-4.2"/></svg><span>Nuevo</span></button>
+      <div class="aviso oculto"></div>
+      <div class="popover-sesion oculto" role="dialog" aria-label="Opciones de sesión"></div>
+      <div class="sugerencias oculto" role="listbox"></div>
+      <div class="banner-modo oculto" role="status">
+        <svg class="bm-ic" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M8 1.8 13.4 4v3.8c0 3.4-2.2 5.5-5.4 6.5C4.8 13.3 2.6 11.2 2.6 7.8V4z"/><path d="M8 5.4v3.2M8 10.8h.01"/></svg>
+        <p class="bm-txt"><b>Modo Sin preguntar activo</b> · Sesión efímera (se restablece automáticamente a Supervisado al cerrar indeev-code)</p>
+        <button type="button" class="bm-volver">Volver a Supervisado</button>
+      </div>
+      <div class="caja">
+        <div class="adjuntos oculto"></div>
+        <div class="linea-texto"><span class="prompt-car">›</span><div class="zona-dictado"><textarea rows="1" spellcheck="false" aria-label="Mensaje para el agente"></textarea><div class="voz-insercion" aria-hidden="true" hidden></div></div></div>
+        <div class="voz-mensajes"><span class="voz-estado" role="status"></span><button type="button" class="boton voz-volver" hidden>Volver a la captura</button><button type="button" class="boton voz-q5" hidden>Dictar con Q5</button></div>
+        <div class="fila-redactor">
+          <label class="pastilla p-proveedor" title="Proveedor"><span class="ico-prov"></span><select class="sel-proveedor" aria-label="Proveedor"></select></label>
+          <label class="pastilla p-modelo" title="Modelo"><span class="punto"></span><select class="sel-modelo" aria-label="Modelo"></select></label>
+          <label class="pastilla" title="Esfuerzo (razonamiento)"><span class="ico-esfuerzo"><svg class="ic-v" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><circle cx="8" cy="8" r="5.5" opacity=".38"/><path d="M8 2.5A5.5 5.5 0 0 1 13.5 8"/><circle cx="8" cy="8" r="1.4" fill="currentColor" stroke="none"/></svg></span><select class="sel-esfuerzo" aria-label="Esfuerzo de razonamiento"></select></label>
+          <button class="pastilla interruptor b-rapido" type="button" aria-label="Velocidad de inferencia" title="Velocidad de inferencia"><svg class="ic-v" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2.2 4.2 8.6h3.7l-.9 5.2 4.8-6.4H8.1z"/></svg><span>Normal</span></button>
+          <label class="pastilla p-modo" title="Modo de permisos"><select class="sel-modo" aria-label="Modo de permisos">
+            <option value="default">Supervisado</option>
+            <option value="acceptEdits">Acepta ediciones</option>
+            <option value="auto">Auto inteligente</option>
+            <option value="plan">Sólo planear</option>
+            <option value="bypassPermissions">Sin preguntar</option></select></label>
+          <button class="pastilla interruptor b-autocuota on" type="button" aria-label="Conmutación automática por cuota" aria-pressed="true" title="Conmutación automática por cuota al proveedor equivalente con más cuota disponible"><svg class="ic-v" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5.5h9.5M10 3l2.7 2.5L10 8M13 10.5H3.5M6 8l-2.7 2.5L6 13"/></svg><span>Auto-cuota</span></button>
+          <button class="pastilla interruptor b-sesion" type="button" aria-label="Opciones de sesión" aria-haspopup="dialog" title="Carpetas adicionales, agente, sandbox, MCPs y acciones de sesión"><svg class="ic-v" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="8" cy="8" r="2.2"/><path d="M8 1.5v2M8 12.5v2M1.5 8h2M12.5 8h2M3.4 3.4l1.4 1.4M11.2 11.2l1.4 1.4M3.4 12.6l1.4-1.4M11.2 4.8l1.4-1.4" stroke-linecap="round"/></svg><span>Sesión</span></button>
+          <span class="espacio"></span>
+          <span class="estado"></span>
+          <span class="voz-medidor" aria-hidden="true" hidden><i></i><i></i><i></i><i></i><i></i></span><button type="button" class="icono b-microfono" aria-label="Dictar mensaje" aria-pressed="false"></button>
+          <button class="enviar" aria-label="Enviar mensaje" title="Enviar (↵)"></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<div id="visor" class="oculto"><img id="visor-img" alt=""></div>
+<div id="soltar" class="oculto"><div>Suelta para adjuntar<small>Las imágenes se adjuntan; otros archivos se mencionan con @</small></div></div>
+
+<div id="velo" class="oculto">
+  <div class="dialogo" role="dialog" aria-modal="true" aria-labelledby="d-titulo" aria-describedby="d-texto">
+    <h2 id="d-titulo"></h2>
+    <p id="d-texto"></p>
+    <input id="d-entrada" class="oculto" spellcheck="false" aria-labelledby="d-titulo">
+    <div class="d-botones" id="d-botones"></div>
+  </div>
+</div>
+<div id="fondo-dialogo" class="oculto">
+  <div id="dialogo" class="dialogo" role="dialog" aria-modal="true" aria-label="Cuadro de diálogo"></div>
+</div>
+<div id="menu" class="oculto" role="menu"></div>
+<div id="tostada" class="oculto"></div>
+
+<script src="js/nucleo.js"></script>
+<script src="js/proveedores.js"></script>
+<script src="js/acp.js"></script>
+<script src="js/conversaciones.js"></script>
+<script src="js/identidad.js"></script>
+<script src="js/lateral.js"></script>
+<script src="js/explorador.js"></script>
+<script src="js/pestanas.js"></script>
+<script src="js/mensajes.js"></script>
+<script src="js/telemetria-dev.js"></script>
+<script src="js/contexto.js"></script>
+<script src="js/sesion.js"></script>
+<script src="js/redactor.js"></script>
+<script src="js/borradores.js"></script>
+<script src="js/voz.js"></script>
+<script src="js/reuniones.js"></script>
+<script src="js/reuniones-experiencia.js"></script>
+<script src="js/reuniones-audio.js"></script>
+<script src="js/prototipo.js"></script>
+<script src="js/vista-previa.js"></script>
+<script src="js/git-studio.js"></script>
+<script src="js/terminal-pty.js"></script>
+<script src="js/notificaciones.js"></script>
+<script src="js/permisos-mac.js"></script>
+<script src="js/subagentes.js"></script>
+<script src="js/ramas.js"></script>
+<script src="js/salas.js"></script>
+<script src="js/cuota.js"></script>
+<script src="js/resiliencia.js"></script>
+<script src="js/integraciones.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/autor.js"></script>
+<script src="js/ajustes.js"></script>
+<script src="js/skills.js"></script>
+<script src="js/flujos.js"></script>
+<script src="js/flujos-v2.js"></script>
+<script src="js/flujos-constructor.js"></script>
+<script src="js/flujos-nucleo.js"></script>
+<script src="js/daemon-ui.js"></script>
+<script src="js/orquestacion-ui.js"></script>
+<script src="js/tareas-ui.js"></script>
+<script src="js/actualizaciones.js"></script>
+<script src="js/secretos.js"></script>
+<script src="js/control.js"></script>
+<script src="js/duplicar.js"></script>
+<script src="js/seleccion.js"></script>
+<script src="js/bienvenida.js"></script>
+<script src="js/marca.js"></script>
+<script src="js/arranque.js"></script>
+</body>
+</html>
